@@ -1,0 +1,19 @@
+name: Publish HMZ
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=HMZ-Remote-Publish.zip
+          test -f "$file" || git show "HEAD^:$file" > "$file"
+          echo "d40d3d6f7bb29323d21ea66c89e50d455f81c45a2e864f9564ad753cbbb8e656  $file" | sha256sum -c
+          unzip -q "$file" -d "$RUNNER_TEMP/hmz"
+          bash "$RUNNER_TEMP/hmz/publish.sh"
