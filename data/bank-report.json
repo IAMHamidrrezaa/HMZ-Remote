@@ -1,0 +1,368 @@
+{
+  "counts": {
+    "ir_files": 9001,
+    "source_commands": 303767,
+    "model_files": 8967,
+    "bank_commands": 298235,
+    "invalid_commands": 2538,
+    "duplicates_within_file": 2994,
+    "normalized": 40,
+    "shared_maps": 258,
+    "button_maps": 8709
+  },
+  "categories": {
+    "other": 5172,
+    "audio": 1394,
+    "tv": 2153,
+    "car": 31,
+    "light": 217
+  },
+  "protocols": {
+    "nec": 10202,
+    "RAW": 131491,
+    "necext": 141769,
+    "rc5": 6066,
+    "nec42": 146,
+    "kaseikyo": 1639,
+    "rc5x": 212,
+    "rc6": 759,
+    "pioneer": 180,
+    "sirc15": 818,
+    "sirc": 1114,
+    "sirc20": 1080,
+    "samsung32": 2469,
+    "rca": 279,
+    "HEX": 11
+  },
+  "ir_digest": "c948431b40c3ae6a580d5856e7f20b519962ec0377033e5e81316130a13eeb95",
+  "excluded_files": [
+    "Miscellaneous/Toilet_Roll_Dispenser/Roll.ir",
+    "Miscellaneous/ir_torch.ir",
+    "Toys/HexBug_Remote/HexBug_Remote_CH-A.ir",
+    "Toys/HexBug_Remote/HexBug_Remote_CH-B.ir",
+    "Vacuum_Cleaners/iLife/iLife_Charger_A4s_Vacuum.ir",
+    "_Converted_/CSV/D/Denon/Processor/4_1.ir",
+    "_Converted_/CSV/D/Denon/Processor/4_3.ir",
+    "_Converted_/CSV/D/Denon/Processor/4_5.ir",
+    "_Converted_/IR_Plus/C/CISCO/8620DVB.ir",
+    "_Converted_/IR_Plus/E/EIKI/LC-360.ir",
+    "_Converted_/IR_Plus/E/EIKI/LC-4200.ir",
+    "_Converted_/IR_Plus/E/EIKI/LC-SVGA860.ir",
+    "_Converted_/IR_Plus/E/EIKI/LC-XGA98OUE.ir",
+    "_Converted_/IR_Plus/H/HAUPPAUGE/A415-HPG.ir",
+    "_Converted_/IR_Plus/H/HB DIGITAL/MAG 250.ir",
+    "_Converted_/IR_Plus/H/HIRSCHMANN/CSTR.ir",
+    "_Converted_/IR_Plus/H/HITACHI/RC-49141.ir",
+    "_Converted_/IR_Plus/H/HUMAX/NA-FOX-C.ir",
+    "_Converted_/IR_Plus/L/LINKSYS/KISS1600.ir",
+    "_Converted_/IR_Plus/P/PHILIPS/HTS3366.ir",
+    "_Converted_/IR_Plus/P/PHILIPS/HTS3544.ir",
+    "_Converted_/IR_Plus/P/PINNACLE/PCTV 800i.ir",
+    "_Converted_/IR_Plus/P/POLLIN/DR200.ir",
+    "_Converted_/IR_Plus/S/SKY/SKY+UK.ir",
+    "_Converted_/IR_Plus/S/SMART/MX83.ir",
+    "_Converted_/IR_Plus/T/TECHNISAT/Digit CCI.ir",
+    "_Converted_/IR_Plus/T/TECHNISAT/FBPNA35.ir",
+    "_Converted_/IR_Plus/T/TECHNISAT/FBTV235S-SAT2.ir",
+    "_Converted_/IR_Plus/T/TECHNISAT/TS35.ir",
+    "_Converted_/IR_Plus/T/TOSHIBA/VX-990.ir",
+    "_Converted_/IR_Plus/Y/YAMAHA/DVD-S557.ir",
+    "_Converted_/IR_Plus/Z/ZEHNDER/DX560.ir",
+    "_Converted_/Pronto/B/BTX/BTX.ir",
+    "_Converted_/Pronto/K/Kloss/NOVABEAM_100.ir"
+  ],
+  "partial_files": [
+    [
+      "ACs/Botti/Botti_BL-168DLR.ir",
+      1
+    ],
+    [
+      "Air_Purifiers/Dyson/Dyson_HotCool_HP07.ir",
+      8
+    ],
+    [
+      "Air_Purifiers/Dyson/Dyson_PurifiyHumidify_PH04.ir",
+      1
+    ],
+    [
+      "DVD_Players/Philips/Philips_RC_5610.ir",
+      1
+    ],
+    [
+      "LED_Lighting/Airivo/AIRIVO_NorthernLights.ir",
+      1
+    ],
+    [
+      "LED_Lighting/ION/ION_HolidayPartyPlus.ir",
+      1
+    ],
+    [
+      "LED_Lighting/ISY/ISY_UNKOWN.ir",
+      1
+    ],
+    [
+      "LED_Lighting/Rusta_Christmas_Tree_Candle/Rusta_Xmas_Candle.ir",
+      1
+    ],
+    [
+      "LED_Lighting/Unknown/44_Button_Generic_LED.ir",
+      1
+    ],
+    [
+      "LED_Lighting/Unknown/Light_Strip.ir",
+      10
+    ],
+    [
+      "Miscellaneous/Acorn/Acorn_Stairlift.ir",
+      1
+    ],
+    [
+      "Miscellaneous/Roksan/Roksan_cd_player.ir",
+      1
+    ],
+    [
+      "Projectors/Casio/Casio_YT-150.ir",
+      1
+    ],
+    [
+      "Projectors/NEC/NEC_RU_M124.ir",
+      1
+    ],
+    [
+      "Projectors/Sony/Sony RM-PJ30/Sony RM-PJ30 ID-3.ir",
+      22
+    ],
+    [
+      "Projectors/Sony/Sony RM-PJ30/Sony RM-PJ30 ID-4.ir",
+      22
+    ],
+    [
+      "TVs/Bolva/Bolva_TV.ir",
+      1
+    ],
+    [
+      "TVs/Furrion/Furrion.ir",
+      1
+    ],
+    [
+      "TVs/Hisense/Hisense_55K3201GUWUS.ir",
+      1
+    ],
+    [
+      "TVs/Hisense/Hisense_EN_33926A.ir",
+      1
+    ],
+    [
+      "TVs/Hitachi/Hitachi_LE46H508.ir",
+      1
+    ],
+    [
+      "TVs/LG/LG_AKB69680401.ir",
+      1
+    ],
+    [
+      "TVs/Sceptre/Sceptre_X50_Series.ir",
+      1
+    ],
+    [
+      "TVs/SkyVue/SKYVUE_03SI-RI.ir",
+      1
+    ],
+    [
+      "TVs/Telecontrole/TC_33_VNS2000.ir",
+      3
+    ],
+    [
+      "TVs/Vizio/Vizio.ir",
+      1
+    ],
+    [
+      "TVs/Vizio/Vizio_D43-C1.ir",
+      1
+    ],
+    [
+      "TVs/Vizio/Vizio_XRT135.ir",
+      1
+    ],
+    [
+      "TVs/Vizio/Vizio_XRT136.ir",
+      1
+    ],
+    [
+      "TVs/Vizio/Vizio_XRT140R.ir",
+      1
+    ],
+    [
+      "Toys/Silverlit/Silverlit-Yoco_Robocombat_blue.ir",
+      2
+    ],
+    [
+      "Toys/Silverlit/Silverlit-Yoco_Robocombat_green.ir",
+      1
+    ],
+    [
+      "Vacuum_Cleaners/Philips/Vacuum_Philips_FC8795.ir",
+      1
+    ],
+    [
+      "Vacuum_Cleaners/iRobot/iRobot_Roomba_600.ir",
+      2
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/4_1.ir",
+      177
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/4_3.ir",
+      106
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/4_5.ir",
+      27
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/4_7.ir",
+      42
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/7_6.ir",
+      8
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/7_7.ir",
+      2
+    ],
+    [
+      "_Converted_/CSV/D/Denon/Receiver/7_8.ir",
+      2
+    ],
+    [
+      "_Converted_/CSV/K/Kenwood/DVD_Changer/182_0.ir",
+      1
+    ],
+    [
+      "_Converted_/CSV/K/Kenwood/DVD_Player/182_0.ir",
+      1
+    ],
+    [
+      "_Converted_/CSV/K/Kenwood/Unknown_RC-P0702/182_-1.ir",
+      1
+    ],
+    [
+      "_Converted_/CSV/T/Theta_Digital/Surround_Processor/16,-1.ir",
+      1
+    ],
+    [
+      "_Converted_/IR_Plus/D/DENON/RC-165.ir",
+      2
+    ],
+    [
+      "_Converted_/IR_Plus/E/EXAMPLE/RC5.ir",
+      1119
+    ],
+    [
+      "_Converted_/IR_Plus/G/GPX/TV.ir",
+      1
+    ],
+    [
+      "_Converted_/IR_Plus/H/HARMAN KARDON/AVR.ir",
+      2
+    ],
+    [
+      "_Converted_/IR_Plus/H/HARMAN KARDON/HK3550.ir",
+      1
+    ],
+    [
+      "_Converted_/IR_Plus/O/OSMC/Remote.ir",
+      14
+    ],
+    [
+      "_Converted_/IR_Plus/P/PANASONIC/TX-TV.ir",
+      1
+    ],
+    [
+      "_Converted_/IR_Plus/P/PHILIPS/FW-362.ir",
+      3
+    ],
+    [
+      "_Converted_/IR_Plus/P/PHILIPS/FW-530C.ir",
+      2
+    ],
+    [
+      "_Converted_/IR_Plus/P/PHILIPS/FW-C399.ir",
+      7
+    ],
+    [
+      "_Converted_/IR_Plus/P/PHILIPS/MCM2150.ir",
+      1
+    ],
+    [
+      "_Converted_/IR_Plus/T/TOSHIBA/CT-90159.ir",
+      1
+    ],
+    [
+      "_Converted_/Power_off.ir",
+      19
+    ],
+    [
+      "_Converted_/Pronto/A/Akai/CT-2870.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/A/Audio_Request/AUDIO_REQUEST.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/B/B&K_Components/AVR202_-_AUDIO.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/G/General_Instruments/unknown.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/K/Kenwood/DV-5900M_1.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/O/OAK/SIGMA_ONE.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/O/ONG/PORTAL_GOLD.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/O/Onkyo/OnkyoRecv_3.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/O/Onkyo/Recv_10.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/R/RFT/GEN_SAT_1.ir",
+      2
+    ],
+    [
+      "_Converted_/Pronto/R/RFT/GEN_TV.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/R/ReQuest_Video/Video_Request.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/R/Revox/B205.ir",
+      16
+    ],
+    [
+      "_Converted_/Pronto/S/Sony/RDR-VX530.ir",
+      1
+    ],
+    [
+      "_Converted_/Pronto/S/Sony/VPL-X600U_-_CONTROL_S.ir",
+      1
+    ]
+  ]
+}
